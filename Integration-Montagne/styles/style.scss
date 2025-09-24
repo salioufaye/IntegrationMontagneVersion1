@@ -1,0 +1,133 @@
+body{
+    background: url(../img/bg.jpg)center/cover repeat;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:30px;
+    background: rgba(53, 51, 51, 0.201);
+    position: fixed;
+    top: 0;
+    width: 95%;
+    z-index: 1000;
+
+    ul{
+       display: flex;
+        justify-content: space-between; 
+        gap: 30px;
+    }
+
+    li{
+        list-style: none;
+    }
+
+    a{
+        padding-right: 30px;
+        color: white;
+        cursor: pointer;
+
+        &:hover{
+            color: black;
+        }
+    }
+
+}
+button{
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    background: transparent;
+    border: rgb(33, 32, 32);
+    color: rgb(238, 233, 233);
+    cursor: pointer;
+    height: 20px;
+
+    &:hover{
+        background: rgb(220, 218, 218);
+        color: rgb(27, 26, 26);
+    }
+}
+div{
+    width: 95%;
+    min-height:100vh;
+    background: white;
+    margin-top: 85px;
+    margin-left: 50px;
+    margin-right: 50px;
+    transform: translateX(-10px);
+
+    &{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    h1{
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 2rem;
+        width: 450px;
+        align-items: center;
+        text-align: center;
+    }
+    p{
+    font-style: italic;
+    width: 450px;
+    align-items: center;
+    text-align: center;
+ 
+    }
+    button{
+    text-transform: uppercase;
+    border: 1px solid rgb(26, 25, 25);
+    padding: 15px;
+    width: 150px;
+    color: black;
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+    text-align: center;
+    align-items: center;
+}
+}
+img{
+    background: url(../img/pic01.jpg) center/cover;
+    margin-bottom: 20px;
+}
+
+.partie-grid{
+    display: grid;
+    grid-template-columns: 50% 50%;
+
+   
+    grid-gauche{
+        background: url(../img/pic02.jpg)center/cover;
+    }
+
+    grid-droite{
+        background: url(../img/pic03.jpg)center/cover;
+    }
+}
+form{
+    width: 85%;
+    margin: 30px auto;
+    max-width: 600px;
+}
+label{
+   font-weight: 600; 
+   font-size: 0.8rem;
+   letter-spacing: 1px;
+}
+input[type="text"],input[type="email"],textarea{
+    width: 100%;
+    margin: 20px 0 40px;
+    border-radius: 4px;
+    border: 1px solid gray;
+    padding: 10px;
+    transition: 0.2s;
+}
+input[type="text"]:focus,input[type="email"]:focus,textarea:focus{
+    outline: 2px solid skyblue;
+}
+textarea{
+    resize: none;
+    height: 150px;
+}
